@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VENUS Handicraft</title>
+
+    <!-- external_links -->
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- AOS JS -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- fonr awesome icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- bootstrap icon link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- jquery cdn link -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+
+    <!-- internal links -->
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/cart_js.js" defer></script>
+    <style>
+        .cart_section {
+            padding: 2rem;
+            background: #fdfdfd;
+            height: 100vh;
+        }
+
+        .cart_container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .cart_products {
+            flex: 1 1 65%;
+        }
+
+        .cart_table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #fff;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .cart_table th,
+        .cart_table td {
+            border: 1px solid #ddd;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        .product_info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .product_info img {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .qty {
+            width: 60px;
+            text-align: center;
+        }
+
+        .remove_btn {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: red;
+            cursor: pointer;
+        }
+
+        .cart_summary {
+            flex: 1 1 30%;
+            background: #faf5f0;
+            padding: 1.5rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            height: fit-content;
+        }
+
+        .cart_summary h3 {
+            margin-bottom: 1rem;
+        }
+
+        .cart_summary p {
+            font-size: 1rem;
+            margin: 0.5rem 0;
+        }
+
+        #checkout_btn {
+            width: 100%;
+            padding: 0.75rem;
+            background: #A0522D;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .cart_container {
+                flex-direction: column;
+            }
+
+            .cart_summary {
+                width: 100%;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <header class="header ">
+        <div class="navbar_box ">
+
+            <!-- navbar top -->
+            <div class="navbar_top ">
+
+                <!-- navbarTop child 1 -->
+
+                <!-- hamburger -->
+                <div class="hamburger ">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+
+                <!-- navbarTop child  -->
+                <!-- navitems -->
+                <ul class="navlinks ">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">products</a></li>
+                    <li><a href="gallery.html">gallery</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+
+
+                <!-- navbarTop child 3 -->
+                <!-- icons -->
+                <div class="right_side icons ">
+                    <a href="https://www.facebook.com" target="_blank"><i class="bi bi-facebook "></i></a>
+                    <a href="https://www.instagram.com" target="_blank"><i class="bi bi-instagram"></i></a>
+                    <a href="https://www.pinterest.com/" target="_blank"><i class="bi bi-pinterest"></i></a>
+                </div>
+            </div>
+
+            <!-- <hr> -->
+
+            <!-- navbar bottom -->
+            <div class="navbar_btm ">
+
+                <!-- child 1 -->
+                <div class="search_bar ">
+                    <i class="bi bi-search"></i>
+
+                </div>
+
+                <!-- child 2 -->
+                <div class="home_link btm ">
+
+                    <ul class="home_content">
+
+                        <!-- Dropdown -->
+                        <li class="dropdown  home1"><a class="shop" href="#">Shop <i
+                                    class="fa-solid fa-circle-chevron-down down_arrow"></i></a>
+
+                            <ul class="dropdown_content">
+                                <li><a href="glass.html">Glass handicraft</a></li>
+                                <li><a href="iron.html">Iron handicraft</a></li>
+                                <li><a href="brass.html">Brass handicraft</a></li>
+                                <li><a href="wood.html">Wood handicraft</a></li>
+                                <li><a href="aluminium.html">Aluminium handicraft</a></li>
+                                <li><a href="handicraft_decorative.html">Handicraft decorative</a></li>
+                                <li><a href="table_wares.html">Table wares</a></li>
+                                <li><a href="home_decore.html">Home decore</a></li>
+                                <li><a href="candle_accessories.html">Candle accessories</a></li>
+                            </ul>
+
+                        </li>
+
+                        <!-- Logo-->
+                        <li class="logo home2">
+                            <a href="index.html"><img src="images/logo.png" alt="VENUS Handicraft Logo"></a>
+                        </li>
+
+                        <!-- Blog -->
+                        <li class="home3">
+                            <a href="blog.html" class="blog" target="_blank">Blog</a>
+                        </li>
+                    </ul>
+                </div>
+                <!-- child3 -->
+                <div class="cart">
+                    <a href="shopping_cart.html"><i class="bi cart_btn bi-cart-fill"></i></a>
+
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> -->
+    <section class="cart_section">
+        <div class="cart_container">
+
+            <!-- Left: Cart Table -->
+            <div class="cart_products">
+                <table class="cart_table">
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Price</th>
+                            <th>Quantity</th>
+                            <th>Subtotal</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="product_info">
+                                Asgaard Sofa
+                            </td>
+                            <td class="price">250000</td>
+                            <td>
+                                <input type="number" class="qty" value="1" min="1">
+                            </td>
+                            <td class="subtotal">250000</td>
+                            <td><button class="remove_btn">&times;</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Right: Cart Totals -->
+            <div class="cart_summary">
+                <h3>Cart Totals</h3>
+                <p>Subtotal: <span id="cart-subtotal">250000</span></p>
+                <p>Total: <span id="cart-total">250000</span></p>
+                <button id="checkout_btn">Check Out</button>
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> -->
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <!-- Brand -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h2 class="footer-logo">Venus</h2>
+                    <p>Crafting elegance with timeless designs. Discover unique handmade creations from Venus
+                        Handicrafts.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="gallery.html">gallery</a></li>
+                        <li><a href="products.html">products</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-3 col-md-6 mb-4 footer-contact">
+                    <h5>Contact</h5>
+                    <p><i class="bi bi-geo-alt-fill"></i> 123 Venus Street, Karachi, PK</p>
+                    <p><i class="bi bi-telephone-fill"></i> +92 300 1234567</p>
+                    <p><i class="bi bi-envelope-fill"></i> support@venus.com</p>
+                </div>
+
+                <!-- Social Media -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Follow Us</h5>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com" target="_blank"><i class="bi bi-facebook "></i></a>
+                        <a href="https://www.instagram.com" target="_blank"><i class="bi bi-instagram"></i></a>
+                        <a href="https://www.pinterest.com/" target="_blank"><i class="bi bi-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom -->
+            <div class="footer-bottom">
+                &copy; 2025 Venus Handicrafts. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+
+
+</html>

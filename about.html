@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VENUS Handicraft</title>
+
+    <!-- External Links -->
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <!-- Bootstrap icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> -->
+<link href="https://cdn.jsdelivr.net/npm/flag-icons/css/flag-icons.min.css" rel="stylesheet">
+
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- AOS (Animate On Scroll) -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- jquery  -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Internal Links -->
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Poppins:wght@400;600&display=swap');
+
+
+        html {
+            font-size: 62.5%;
+            /* 10px */
+        }
+
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        li {
+            list-style: none;
+        }
+
+        a {
+
+            text-decoration: none;
+        }
+
+        .fa-solid,
+        .bi {
+            color: var(--blush);
+            font-size: 2rem;
+            padding: 0.5em;
+
+        }
+
+        :root {
+            --blush: #D3423D;
+            /* soft blush background */
+            --charcoal: #182A2F;
+            /* deep charcoal teal */
+            --earth-green: #506F50;
+            /* muted earthy green */
+            --sage: #809E86;
+            /* sage gray-green */
+            --coral: #D3423D;
+            /* coral-peach accent */
+            --white: #ffffff;
+            --coral-rgb: 211, 66, 61;
+        }
+
+        /* ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+        /* header */
+
+        .header {
+            width: 100%;
+            background: var(--charcoal);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 8px 20px rgba(var(--coral-rgb), 0.3);
+
+        }
+
+        .navbar_box {
+            max-width: 95%;
+            margin: 0 auto;
+            /* padding: 0.5em; */
+        }
+
+        /* navbar_top and its children */
+
+        .navbar_top {
+            max-width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1em;
+            /* border-bottom: 2px solid var(--coral); */
+
+        }
+
+        .hamburger {
+            display: none;
+        }
+
+        .navlinks {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            gap: 1.5rem;
+            /* padding: 0.5em; */
+        }
+
+        .navlinks li a {
+            display: block;
+            font-size: 1.8rem;
+            padding: 0.25em;
+            text-transform: uppercase;
+            color: var(--blush);
+            letter-spacing: 0.1em;
+        }
+
+        .navlinks li a:hover {
+            font-weight: bold;
+        }
+
+        /* ///////////////////////////////////////////////////////////////////////////////////////// */
+
+        /* navbar bottom */
+
+        .navbar_btm {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .home_content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 5rem;
+        }
+
+        .home_content li a {
+            font-size: 1.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #D3423D;
+        }
+
+
+        .home1 {
+            order: 3;
+        }
+
+        .home2 {
+            /* flex-item: logo */
+            order: 2;
+        }
+
+        .home3 {
+            /* flex-item: blog */
+            order: 1;
+        }
+
+        .blog,
+        .shop {
+            display: block;
+            font-size: 1.8rem;
+            text-transform: uppercase;
+            padding: 0.25em;
+            color: var(--blush);
+            letter-spacing: 0.1em;
+        }
+
+        .blog:hover,
+        .shop:hover {
+            font-weight: bold;
+        }
+
+        .logo img {
+            width: 8rem;
+            height: 8rem;
+            border: 2px solid var(--blush);
+            border-radius: 50%;
+            display: block;
+            margin: 0.5em;
+        }
+
+        .search_box {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .search_input {
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 0;
+            padding: 10px 15px;
+            border: 1px solid var(--blush);
+            border-radius: 25px;
+            background-color: var(--charcoal);
+            color: var(--white);
+            font-size: 1.4rem;
+            opacity: 0;
+            transition:
+                width 0.4s ease-in-out,
+                opacity 0.3s ease-in-out,
+                box-shadow 0.3s ease-in-out;
+            outline: none;
+            box-shadow: 0 0 0 transparent;
+            padding-left: 20px;
+        }
+
+        .search_input::placeholder {
+            color: var(--sage);
+            opacity: 0.8;
+            font-style: italic;
+        }
+
+        .search_box:hover .search_input,
+        .search_input:focus {
+            width: 220px;
+            opacity: 1;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .bi-search {
+            z-index: 100;
+            font-size: 3rem;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+            color: var(--coral);
+            transition: color 0.3s ease-in-out, transform 0.2s;
+        }
+
+        .bi-search:hover {
+            color: var(--blush);
+            transform: scale(1.1);
+        }
+
+
+
+        .cart {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            /* border: 2px solid red; */
+            width: 5rem;
+            height: 4.5rem;
+        }
+
+        .cart_counter {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            background-color: var(--sage);
+            width: 2rem;
+            height: 2rem;
+            text-align: center;
+            font-size: 1.5rem;
+            border-radius: 50%;
+            position: absolute;
+            top: 0;
+            right: 0;
+        }
+
+        .bi-cart-fill {
+            font-size: 3rem;
+        }
+
+        /* //////////////////////////////////////////////////////// */
+
+        /* dropdown */
+
+        .dropdown {
+            position: relative;
+        }
+
+        .dropdown_content {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0%;
+            width: 200px;
+            background-color: var(--charcoal);
+            /* border:2px solid #A0522D; */
+            box-shadow: 0 8px 20px var(--blush);
+            width: 20rem;
+            padding: 1em;
+            z-index: 999;
+        }
+
+        .dropdown_content li a {
+            display: block;
+            text-transform: capitalize;
+            font-size: 1.8rem;
+            padding: 0.25em;
+            color: var(--blush);
+            /* font-weight: 900; */
+            transition: 0.3s;
+        }
+
+        .dropdown_content li a:hover {
+            color: #ff914d;
+            padding-left: 1rem;
+        }
+
+        /* keep hover for desktop */
+        @media (min-width: 787px) {
+            .dropdown:hover .dropdown_content {
+                display: block;
+            }
+        }
+
+        /* RESPONSIVE STYLES */
+        @media (max-width:786px) {
+            .hamburger {
+                display: block;
+                cursor: pointer;
+            }
+
+            .navbar_top {
+                position: relative;
+                flex-wrap: wrap;
+            }
+
+            /* Mobile overlay: make the menu a fixed, scrollable overlay */
+            .navlinks {
+                display: none;
+                /* still toggled by your jQuery */
+                position: fixed;
+                top: 9rem;
+                /* leave the sticky header visible — adjust if needed */
+                left: 0;
+                right: 0;
+                bottom: 0;
+                width: 100%;
+                overflow-y: auto;
+                /* IMPORTANT: menu content scrolls, not the page behind */
+                -webkit-overflow-scrolling: touch;
+                background-color: var(--charcoal);
+                /* matches header color, slight translucency */
+                box-shadow: 0 8px 20px #843b195d;
+                box-shadow: 0 8px 20px rgba(var(--coral-rgb), 0.4);
+                z-index: 2000;
+                padding: 1rem;
+            }
+
+            /* Full-width link blocks for easier tapping */
+            .navlinks li {
+                width: 100%;
+            }
+
+            .navlinks li a {
+                display: block;
+                padding: 1rem 0.5rem;
+                font-size: 1.6rem;
+                border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+            }
+
+            /* Dropdown flows inside the overlay and scrolls independently */
+            .dropdown {
+                width: 100%;
+                background-color: var(--charcoal);
+            }
+
+            .dropdown_content {
+                display: none;
+                position: static;
+                width: 100%;
+                padding-left: 1rem;
+                background: transparent;
+                box-shadow: none;
+            }
+
+            /* when toggled by JS */
+            .dropdown.open .dropdown_content {
+                display: block;
+            }
+
+
+            .icons {
+                display: none;
+            }
+
+            .navbar_btm {
+                display: none;
+            }
+
+            .hamburger {
+                order: 1;
+            }
+
+            .logo {
+                order: 2;
+            }
+
+            .cart {
+                order: 3;
+            }
+
+            .logo a img {
+                max-width: 70px;
+                max-height: 70px;
+            }
+        }
+
+        @media (min-width: 786px) {
+            .navlinks {
+                display: flex !important;
+                flex-direction: row;
+            }
+        }
+
+        /* animation */
+
+
+        /* logo animation */
+
+        .logo img,
+        .app {
+            animation: pulse 3s infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+                box-shadow: 0 0 0px var(--blush);
+
+                /* subtle brown glow */
+            }
+
+            50% {
+                transform: scale(1.05);
+                box-shadow: 0 0 25px var(--blush);
+                /* stronger glow */
+            }
+        }
+
+
+        /* Hover underline grow effect (excluding logo) */
+        .navlinks li a,
+        .blog {
+            position: relative;
+        }
+
+        .navlinks li a::after,
+        .blog::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -3px;
+            width: 0;
+            height: 2px;
+            background-color: var(--blush);
+            transition: width 0.3s ease;
+        }
+
+        .navlinks li a:hover::after,
+        .blog:hover::after {
+            width: 100%;
+        }
+
+        .down_arrow {
+            display: inline-block;
+            cursor: pointer;
+            animation: bounce 2s infinite ease-in-out;
+        }
+
+        @keyframes bounce {
+
+            0%,
+            20%,
+            50%,
+            80%,
+            100% {
+                transform: translateY(0);
+            }
+
+            40% {
+                transform: translateY(4px);
+                /* smaller downward move */
+            }
+
+            60% {
+                transform: translateY(2px);
+                /* smaller upward move */
+            }
+        }
+
+        /* Base pulse animation */
+        .icons a i {
+            animation: iconPulse 3s infinite ease-in-out;
+            display: inline-block;
+        }
+
+        /* Keyframes (scale only, no box-shadow) */
+        @keyframes iconPulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.2);
+            }
+        }
+
+        /* Staggered animation delays */
+        .icons a:nth-child(1) i {
+            animation-delay: 0s;
+            /* Facebook */
+        }
+
+        .icons a:nth-child(2) i {
+            animation-delay: 0.5s;
+            /* Instagram */
+        }
+
+        .icons a:nth-child(3) i {
+            animation-delay: 1s;
+            /* Pinterest */
+        }
+
+
+        /* Optional: add hover effect for more interactivity */
+        .icons a i:hover {
+            transform: scale(1.3);
+            color: #843b19;
+            /* darker brown on hover */
+        }
+
+        /* >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> */
+        /* Footer */
+        footer {
+
+            background: var(--charcoal);
+            color: #fff;
+            padding: 60px 20px 20px;
+            position: relative;
+
+        }
+
+        footer .footer-logo {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #ff914d;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        footer h5 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+
+        footer h5::after {
+            content: "";
+            display: block;
+            width: 40px;
+            height: 3px;
+            background: #a0522d;
+            margin-top: 8px;
+            border-radius: 3px;
+        }
+
+        footer ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        footer ul li {
+            margin-bottom: 10px;
+        }
+
+        footer ul li a {
+            color: #ccc;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        footer ul li a:hover {
+            color: #ff914d;
+            padding-left: 5px;
+        }
+
+        /* Contact info */
+        .footer-contact p {
+            margin: 5px 0;
+            color: #ccc;
+        }
+
+        .footer-contact i {
+            color: #a0522d;
+            margin-right: 8px;
+        }
+
+        /* Social icons */
+        .social-icons {
+            margin-top: 15px;
+        }
+
+        .social-icons a {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            /* color: white; */
+            color: #a0522d;
+            margin-right: 10px;
+            font-size: 1.2rem;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            background: #e9bea3fd;
+            transform: scale(1.1);
+        }
+
+        /* Copyright */
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 30px;
+            padding-top: 15px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            footer {
+                text-align: center;
+            }
+
+            .social-icons {
+                justify-content: center;
+            }
+        }
+
+        /* Achievements Section */
+.achievements-section {
+  background: var(--sage);
+  color: var(--charcoal);
+}
+
+.section-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--charcoal);
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: var(--blush);
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* Stats */
+.stat-box {
+  background: var(--white);
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.stat-box h2 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--blush);
+}
+
+.stat-box p {
+  margin-top: 0.5rem;
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+.stat-box:hover {
+  transform: translateY(-8px);
+}
+
+/* Milestone Cards */
+.milestone-card {
+  background: var(--charcoal);
+  color: var(--white);
+  padding: 2rem;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.milestone-card h4 {
+  color: var(--blush);
+  font-weight: bold;
+}
+
+.milestone-card:hover {
+  background: var(--earth-green);
+  transform: scale(1.05);
+}
+
+/* Flags */
+.flag-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--white);
+  padding: 1rem;
+  border-radius: 12px;
+  width: 90px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.flag-box span {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.flag-box p {
+  font-size: 1.4rem;
+  margin: 0;
+  color: var(--charcoal);
+}
+
+.flag-box:hover {
+  transform: translateY(-5px);
+  background: rgba(var(--coral-rgb), 0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .stat-box h2 {
+    font-size: 2.2rem;
+  }
+  .section-title {
+    font-size: 2.5rem;
+  }
+}
+
+    </style>
+
+</head>
+
+<body>
+    <header class="header ">
+        <div class="navbar_box ">
+
+            <!-- navbar top -->
+            <div class="navbar_top ">
+
+                <!-- navbarTop child 1 -->
+
+                <!-- hamburger -->
+                <div class="hamburger ">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+
+                <!-- navbarTop child  -->
+                <!-- navitems -->
+                <ul class="navlinks ">
+                    <li><a class="nav_item" href="index.html">Home</a></li>
+                    <li><a class="nav_item" href="about.html">About</a></li>
+                    <li><a class="nav_item" href="products.html">products</a></li>
+                    <li><a class="nav_item" href="gallery.html">gallery</a></li>
+                    <li><a class="nav_item" href="faq.html">FAQ</a></li>
+                    <li><a class="nav_item" href="contact.html">Contact</a></li>
+
+                </ul>
+
+
+
+                <!-- navbarTop child 3 -->
+                <!-- icons -->
+                <div class="right_side icons ">
+                    <a href="feedback.html" target="_blank"><i class="bi bi-chat-left-heart-fill"></i></a>
+                    <a href="https://www.facebook.com" target="_blank"><i class="bi bi-facebook "></i></a>
+                    <a href="https://www.instagram.com" target="_blank"><i class="bi bi-instagram"></i></a>
+                    <a href="https://www.pinterest.com/" target="_blank"><i class="bi bi-pinterest"></i></a>
+                </div>
+            </div>
+
+            <hr>
+
+            <!-- navbar bottom -->
+            <div class="navbar_btm ">
+
+                <!-- child 1 -->
+                <div class="search_box ">
+                    <i class="bi bi-search"></i>
+                    <input class="search_input" type="text" placeholder="Search...">Search item
+
+                </div>
+
+                <!-- child 2 -->
+                <div class="home_link btm ">
+
+                    <ul class="home_content">
+
+                        <!-- Dropdown -->
+                        <li class="dropdown  home1"><a class="shop" href="#">Shop <i
+                                    class="fa-solid fa-circle-chevron-down down_arrow"></i></a>
+
+                            <ul class="dropdown_content">
+                                <li><a href="glass.html">Glass handicraft</a></li>
+                                <li><a href="iron.html">Iron handicraft</a></li>
+                                <li><a href="brass.html">Brass handicraft</a></li>
+                                <li><a href="wood.html">Wood handicraft</a></li>
+                                <li><a href="aluminium.html">Aluminium handicraft</a></li>
+                                <li><a href="handicraft_decorative.html">Handicraft decorative</a></li>
+                                <li><a href="table_wares.html">Table wares</a></li>
+                                <li><a href="home_decore.html">Home decore</a></li>
+                                <li><a href="candle_accessories.html">Candle accessories</a></li>
+                            </ul>
+
+                        </li>
+
+                        <!-- Logo-->
+                        <li class="logo home2">
+                            <a href="index.html"><img src="images/logo_new.png" alt="VENUS Handicraft Logo"></a>
+                        </li>
+
+                        <!-- Blog -->
+                        <li class="home3">
+                            <a href="blog.html" class="blog" target="_blank">Blog</a>
+                        </li>
+                    </ul>
+                </div>
+                <!-- child3 -->
+                <div class="cart">
+                    <a href="shopping_cart.html"><i class="bi cart_btn bi-cart-fill"></i></a>
+                    <div class="cart_counter">0</div>
+
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> -->
+
+    <!-- Hero Section -->
+  <section class="hero_section d-flex align-items-center justify-content-center text-center text-white"
+    style="background: linear-gradient(rgba(24,42,47,0.8),rgba(24,42,47,0.8)), url('https://picsum.photos/1600/700?craft'); background-size: cover; background-position: center; height: 80vh;">
+    <div data-aos="fade-up">
+      <h1 class="display-3 fw-bold" style="color: var(--blush);">About VENUS</h1>
+      <p class="lead mt-3" style="color: var(--white);">Celebrating tradition through handcrafted art</p>
+    </div>
+  </section>
+
+  <!-- Our Story -->
+  <section class="py-5 container">
+    <div class="row align-items-center">
+      <div class="col-md-6" data-aos="fade-right">
+        <img src="https://picsum.photos/600/400?handmade" class="img-fluid rounded shadow" alt="Our Story">
+      </div>
+      <div class="col-md-6" data-aos="fade-left">
+        <h2 class="fw-bold mb-3" style="color: var(--charcoal);">Our Story</h2>
+        <p style="font-size: 1.6rem; color: var(--sage);">
+          VENUS Handicraft was born with a vision to revive and preserve the timeless art of traditional craftsmanship. Each creation tells a story of dedication, heritage, and artistry passed down through generations.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission & Vision -->
+  <section class="py-5 text-center" style="background: var(--sage);">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6 mb-4" data-aos="zoom-in">
+          <i class="fa-solid fa-bullseye fa-3x mb-3" style="color: var(--blush);"></i>
+          <h3 class="fw-bold">Our Mission</h3>
+          <p style="font-size: 1.5rem; color: var(--charcoal);">
+            To empower artisans by bringing their craft to the global stage, ensuring sustainability and fair trade.
+          </p>
+        </div>
+        <div class="col-md-6 mb-4" data-aos="zoom-in" data-aos-delay="200">
+          <i class="fa-solid fa-eye fa-3x mb-3" style="color: var(--blush);"></i>
+          <h3 class="fw-bold">Our Vision</h3>
+          <p style="font-size: 1.5rem; color: var(--charcoal);">
+            To become a beacon of authentic craftsmanship, admired for creativity, culture, and community.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craftsmanship / Process -->
+  <section class="py-5 container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="fw-bold" style="color: var(--charcoal);">The Craftsmanship</h2>
+      <p style="color: var(--sage);">Handmade with love, skill, and heritage</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="flip-left">
+        <div class="card h-100 shadow border-0">
+          <img src="https://picsum.photos/400/300?weaving" class="card-img-top" alt="Weaving">
+          <div class="card-body text-center">
+            <h5 class="fw-bold" style="color: var(--blush);">Weaving</h5>
+            <p style="color: var(--charcoal);">Intricate patterns created with patience and skill.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="flip-left" data-aos-delay="200">
+        <div class="card h-100 shadow border-0">
+          <img src="https://picsum.photos/400/300?pottery" class="card-img-top" alt="Pottery">
+          <div class="card-body text-center">
+            <h5 class="fw-bold" style="color: var(--blush);">Pottery</h5>
+            <p style="color: var(--charcoal);">Clay molded into timeless works of art.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="flip-left" data-aos-delay="400">
+        <div class="card h-100 shadow border-0">
+          <img src="https://picsum.photos/400/300?embroidery" class="card-img-top" alt="Embroidery">
+          <div class="card-body text-center">
+            <h5 class="fw-bold" style="color: var(--blush);">Embroidery</h5>
+            <p style="color: var(--charcoal);">Delicate stitches that carry cultural legacy.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section class="py-5 text-white" style="background: var(--charcoal);">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-5" style="color: var(--blush);">Meet Our Artisans</h2>
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="fade-up">
+          <img src="https://picsum.photos/200/200?artisan1" class="rounded-circle mb-3 shadow" alt="Artisan 1">
+          <h5 class="fw-bold">Aisha Khan</h5>
+          <p style="color: var(--sage);">Master Weaver</p>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <img src="https://picsum.photos/200/200?artisan2" class="rounded-circle mb-3 shadow" alt="Artisan 2">
+          <h5 class="fw-bold">Rahim Uddin</h5>
+          <p style="color: var(--sage);">Pottery Expert</p>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="400">
+          <img src="https://picsum.photos/200/200?artisan3" class="rounded-circle mb-3 shadow" alt="Artisan 3">
+          <h5 class="fw-bold">Sana Ali</h5>
+          <p style="color: var(--sage);">Embroidery Specialist</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- Achievements & Milestones -->
+<section class="achievements-section py-5">
+  <div class="container text-center">
+    <h2 class="section-title mb-5" data-aos="fade-up">Achievements & Milestones</h2>
+
+    <!-- Stats -->
+    <div class="row g-4 mb-5">
+      <div class="col-md-3 col-6" data-aos="zoom-in">
+        <div class="stat-box">
+          <h2 class="counter" data-target="500">0</h2>
+          <p>Unique Products</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="200">
+        <div class="stat-box">
+          <h2 class="counter" data-target="100">0</h2>
+          <p>Skilled Artisans</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="400">
+        <div class="stat-box">
+          <h2 class="counter" data-target="25">0</h2>
+          <p>Years of Legacy</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="600">
+        <div class="stat-box">
+          <h2 class="counter" data-target="30">0</h2>
+          <p>Countries Served</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Milestones Timeline -->
+    <div class="row mb-5">
+      <div class="col-md-4" data-aos="fade-right">
+        <div class="milestone-card">
+          <h4>1999</h4>
+          <p>Founded with a mission to preserve heritage crafts.</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up">
+        <div class="milestone-card">
+          <h4>2010</h4>
+          <p>Expanded globally, reaching customers in 10+ countries.</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-left">
+        <div class="milestone-card">
+          <h4>2023</h4>
+          <p>Recognized internationally as a leader in handicrafts.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Global Presence -->
+    <h3 class="fw-bold mb-4" data-aos="fade-up">Our Global Presence</h3>
+    <div class="d-flex flex-wrap justify-content-center gap-4">
+      <div class="flag-box" data-aos="flip-up">
+        <span class="fi fi-us"></span>
+        <p>USA</p>
+      </div>
+      <div class="flag-box" data-aos="flip-up" data-aos-delay="100">
+        <span class="fi fi-gb"></span>
+        <p>UK</p>
+      </div>
+      <div class="flag-box" data-aos="flip-up" data-aos-delay="200">
+        <span class="fi fi-ae"></span>
+        <p>UAE</p>
+      </div>
+      <div class="flag-box" data-aos="flip-up" data-aos-delay="300">
+        <span class="fi fi-in"></span>
+        <p>India</p>
+      </div>
+      <div class="flag-box" data-aos="flip-up" data-aos-delay="400">
+        <span class="fi fi-pk"></span>
+        <p>Pakistan</p>
+      </div>
+      <div class="flag-box" data-aos="flip-up" data-aos-delay="500">
+        <span class="fi fi-fr"></span>
+        <p>France</p>
+      </div>
+      <div class="flag-box" data-aos="flip-up" data-aos-delay="600">
+        <span class="fi fi-de"></span>
+        <p>Germany</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Call to Action -->
+  <section class="py-5 text-center text-white" style="background: var(--earth-green);">
+    <div data-aos="fade-up">
+      <h2 class="fw-bold">Join Our Journey</h2>
+      <p class="mb-4">Be part of a movement that values tradition, creativity, and authenticity.</p>
+      <a href="shop.html" class="btn btn-lg" style="background: var(--blush); color: var(--white); border-radius: 30px;">
+        Explore Our Collection
+      </a>
+    </div>
+  </section>
+    <!-- >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> -->
+    <!-- Footer -->
+    <footer>
+        <div class="container-fluid">
+            <div class="row">
+                <!-- Brand -->
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <h2 class="footer-logo">Venus</h2>
+                    <p>Crafting elegance with timeless designs. Discover unique handmade creations from Venus
+                        Handicrafts.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="gallery.html">gallery</a></li>
+                        <li><a href="products.html">products</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-3 col-md-6 mb-4 footer-contact">
+                    <h5>Contact</h5>
+                    <p><i class="bi bi-geo-alt-fill"></i> 123 Venus Street, Karachi, PK</p>
+                    <p><i class="bi bi-telephone-fill"></i> +92 300 1234567</p>
+                    <p><i class="bi bi-envelope-fill"></i> support@venus.com</p>
+                </div>
+
+                <!-- Social Media -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Follow Us</h5>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com" target="_blank"><i class="bi bi-facebook "></i></a>
+                        <a href="https://www.instagram.com" target="_blank"><i class="bi bi-instagram"></i></a>
+                        <a href="https://www.pinterest.com/" target="_blank"><i class="bi bi-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom -->
+            <div class="footer-bottom">
+                &copy; 2025 Venus Handicrafts. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
